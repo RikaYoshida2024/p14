@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Arial, sans-serif; background: linear-gradient(to right, #ff9a9e, #fad0c4); }
+header { background: #ff6f61; color: white; text-align: center; padding: 1rem; }
+header nav a { margin: 0 10px; color: yellow; font-weight: bold; text-decoration: none; }
+header nav a:hover { color: white; }
+.section { padding: 2rem; text-align: center; }
+#home { background: #fbc2eb; }
+#about { background: #a1c4fd; }
+#contact { background: #c2e9fb; }
+footer { background: #6a11cb; color: white; text-align: center; padding: 1rem; }
